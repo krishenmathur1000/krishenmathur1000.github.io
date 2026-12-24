@@ -68,65 +68,100 @@ const bitmap = ctx.createImageData(size, size);
 vinyl(bitmap.data, size);
 ctx.putImageData(bitmap, 0, 0);
 
-let angle = 0, speed = 0, spin = false, spinFrame = 0, then = 0, gesture = null;
-function draw() { label.style.transform = 'rotate(' + angle + 'deg)'; }
-function tick(now) {
-  const dt = Math.min(42,now - then);
-  then = now;
-  angle = (angle + dt * speed) % 360;
+const track = $('#track'), control = $('#spin'), pauseButton = $('.stop-music');
+const statusLine = $('#trackStatus');
+track.volume = .55;
+let gesture = null, frame = 0, deckInView = true;
+const turn = 360 / 8;
+function draw(seconds = track.currentTime) {
+  label.style.transform = 'rotate(' + (seconds * turn % 360) + 'deg)';
+}
+function tick() {
+  if (track.paused || gesture || reduce.matches || !deckInView) return;
   draw();
-  if (!spin) speed *= Math.exp(-dt/510);
-  spinFrame = Math.abs(speed)>.002 ? requestAnimationFrame(tick) : 0;
+  frame = requestAnimationFrame(tick);
 }
-function start(on, velocity=0) {
-  spin = on;
-  disc.setAttribute('aria-pressed', String(on));
-  hint.textContent = on ? 'Stop spinning' : 'Drag to spin';
-  speed = spin ? .053 : velocity;
-  cancelAnimationFrame(spinFrame);
-  then = performance.now();
-  if (speed) spinFrame = requestAnimationFrame(tick);
+function update() {
+  const playing = !track.paused;
+  disc.setAttribute('aria-pressed', String(playing));
+  control.classList.toggle('playing', playing);
+  hint.textContent = playing ? 'Pause' : 'Play Side A';
+  pauseButton.hidden = !playing || deckInView;
+  cancelAnimationFrame(frame);
+  tick();
 }
-function toggle(){ start(!spin); }
-$('#spin').onclick = toggle;
-disc.addEventListener('click',e => { if (!e.detail) toggle(); });
+function play() {
+  statusLine.textContent = '';
+  if (track.error) track.load();
+  track.play().catch(error=>{
+    if (error.name !== 'AbortError') statusLine.textContent = 'Audio unavailable. Tap to retry.';
+    update();
+  });
+}
+function toggle() { if(track.paused) play(); else track.pause(); }
+track.addEventListener('play',update);
+track.addEventListener('pause',update);
+track.addEventListener('playing',update);
+track.addEventListener('error',update);
+reduce.addEventListener('change',update);
+new IntersectionObserver(entries=>{
+  deckInView = entries[0].isIntersecting;
+  update();
+}).observe(control);
+control.onclick = toggle;
+pauseButton.onclick = () => track.pause();
+disc.addEventListener('click',event=>{ if(event.detail===0) toggle(); });
+
+function wrap(time) {
+  const duration = Number.isFinite(track.duration) && track.duration>0 ? track.duration : 64;
+  return ((time % duration)+duration)%duration;
+}
+function seek(seconds) {
+  const time = wrap(seconds);
+  track.currentTime = time;
+  draw(time);
+}
 disc.onkeydown = e => {
-  if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+  if(e.key!=='ArrowLeft' && e.key!=='ArrowRight') return;
   e.preventDefault();
-  start(false);
-  angle += e.key === 'ArrowLeft' ? -15 : 15;
-  draw();
+  seek(track.currentTime + (e.key==='ArrowLeft' ? -5 : 5));
 };
+
 const pointerAngle = (e,g) => Math.atan2(e.clientY-g.cy,e.clientX-g.cx)*180/Math.PI;
 disc.onpointerdown = e => {
-  if (!e.isPrimary || e.button !== 0) return;
-  const r = disc.getBoundingClientRect();
-  gesture = {id:e.pointerId,cx:r.left+r.width/2,cy:r.top+r.height/2,distance:0,t:e.timeStamp,active:spin,v:0};
-  gesture.last = pointerAngle(e,gesture);
+  if (!e.isPrimary || e.button!==0) return;
+  const r=disc.getBoundingClientRect();
+  gesture={id:e.pointerId,cx:r.left+r.width/2,cy:r.top+r.height/2,x:e.clientX,y:e.clientY,
+    active:!track.paused,seconds:track.currentTime,drag:false};
+  gesture.last=pointerAngle(e,gesture);
   disc.setPointerCapture(e.pointerId);
-  start(false);
 };
 disc.onpointermove = e => {
-  const g = gesture;
-  if (!g || g.id !== e.pointerId) return;
-  const current = pointerAngle(e,g), delta = (current-g.last+540)%360-180;
-  g.last = current;
-  g.distance += Math.abs(delta);
-  g.v = .64*g.v+.36*delta/Math.max(8,e.timeStamp-g.t);
-  g.t = e.timeStamp;
-  angle += delta;
-  draw();
-};
-disc.onpointerup = e => {
   const g=gesture;
-  if (!g || g.id!==e.pointerId) return;
-  gesture=null;
-  if(g.distance<3) start(!g.active);
-  else if (!reduce.matches && e.timeStamp-g.t<90) start(false,Math.max(-.7,Math.min(.7,g.v)));
+  if(!g || g.id!==e.pointerId) return;
+  if(!g.drag){
+    if(Math.hypot(e.clientX-g.x,e.clientY-g.y)<5) return;
+    g.drag=true;
+    track.pause();
+  }
+  const current=pointerAngle(e,g);
+  const delta=(current-g.last+540)%360-180;
+  g.last=current;
+  g.seconds=wrap(g.seconds+delta/turn);
+  draw(g.seconds);
+  hint.textContent = '0' + Math.floor(g.seconds/60) + ':' + String(Math.floor(g.seconds%60)).padStart(2,'0');
 };
-disc.onlostpointercapture = () => {gesture=null;};
-reduce.addEventListener('change',()=>start(false));
-
+function release(e) {
+  const g=gesture;
+  if(!g || g.id!==e.pointerId) return;
+  gesture=null;
+  if(g.drag){
+    seek(g.seconds);
+    if(g.active) play();
+  } else if(e.type==='pointerup') toggle();
+  update();
+}
+disc.onpointerup=disc.onlostpointercapture=disc.onpointercancel=release;
 // A bundle of phase-shifted waveforms, drawn once and bent gently around the pointer.
 const ribbon = $('#ribbon'), field = ribbon.getContext('2d');
 const trail = $('#trail'), brush = trail.getContext('2d');

@@ -163,3 +163,27 @@ footer p{color:#d0d0c9;max-width:28em;margin:24px 0 36px}
  *,*::before,*::after{transition:none!important}
  #trail{display:none}
 }
+
+/* Keep playback opt-in, with a pause control beyond the turntable. */
+.hint {color:var(--ink);bottom:0;min-height:44px;letter-spacing:.025em;font-weight:600}
+.hint .icon{color:#db4214;width:16px;height:16px}
+#spin:not(.playing) #pauseIcon,#spin.playing #playIcon,.stop-music[hidden]{display:none}
+.stop-music{position:fixed;right:20px;bottom:max(20px,env(safe-area-inset-bottom));z-index:4;min-height:44px;font-size:.9rem;box-shadow:0 2px 12px #0002;border-color:#ffffff40}
+.stop-music .icon{color:var(--accent)}
+.stop-music:hover .icon{color:currentColor}
+#trackStatus:not(:empty){position:absolute;top:100%;right:0;font-size:.88rem;background:var(--paper)}
+.details.wearable{max-width:1000px}
+.wearable p{max-width:730px}
+.pcb-images{display:grid;grid-template-columns:1fr 3.58fr;gap:clamp(12px,2vw,26px);margin-top:26px}
+.pcb-images a,.diagram{min-width:0;display:block}
+.pcb-images img,.diagram img{border-radius:10px;float:none;display:block;width:100%;height:auto;margin:0}
+.pcb-images span,.diagram span{display:inline-block;font-size:.95rem;line-height:1.3;margin-top:9px;text-decoration:underline;text-decoration-color:#a8a8a2;text-underline-offset:4px}
+.pcb-images a:hover span,.diagram:hover span{text-decoration-color:var(--accent)}
+.diagram{margin-top:25px}
+@media(max-width:1024px){.hint{bottom:-4%}}
+@media(max-width:760px){
+ .pcb-images{grid-template-columns:100%;gap:20px}
+ .pcb-images a:first-child{max-width:246px}
+ .hint{bottom:-16px;gap:5px;font-size:.82rem}
+ .stop-music{right:12px;bottom:12px}
+}

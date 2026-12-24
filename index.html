@@ -13,8 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="style.css">
-<script src="deck.js" defer></script>
+<link rel="stylesheet" href="style.css?v=2">
+<script src="deck.js?v=2" defer></script>
 </head>
 <body id="home">
 <a href="#projects" class="skip">Skip to projects</a>
@@ -33,7 +33,7 @@
   <div class="actions"><a class="button orange" href="#projects"><svg class="icon grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/><rect x="3" y="13" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/><rect x="13" y="3" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/><rect x="13" y="13" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/></svg>View projects</a><a href="resume.pdf" class="button outline" target="_blank" rel="noopener"><svg class="icon doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5M9 12h6M9 16h6"/></svg>Résumé</a></div>
  </div>
  <div class="deck">
-  <button id="record" aria-label="Spin vinyl record. Drag or use left and right keys to turn." aria-pressed="false" aria-describedby="spinText">
+  <button id="record" aria-label="Play or pause Side A. Drag or use the left and right keys to seek." aria-pressed="false" aria-describedby="spinText">
    <canvas id="grooves" aria-hidden="true"></canvas>
    <svg class="label" viewBox="0 0 200 200" aria-hidden="true">
  <defs>
@@ -104,7 +104,12 @@
  <path d="M-9 55h18v10l-3 3H-7l-2 -3Z" fill="#ff5924"/><path d="M-8 65h16" stroke="#a62500" stroke-width="2"/>
  </g></g>
 </g></svg>
-  <button class="hint" id="spin"><svg class="icon spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-7 9m4-11 3 3 2-4"/><circle cx="12" cy="12" r="2"/></svg><span id="spinText">Drag to spin</span></button>
+  <audio id="track" preload="metadata" loop src="side-a.mp3"></audio>
+  <button class="hint" id="spin">
+   <svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path id="playIcon" d="M5 2l13 8-13 8z"/><path id="pauseIcon" d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>
+   <span id="spinText">Play Side A</span>
+  </button>
+  <span id="trackStatus" role="status"></span>
  </div>
 </section>
 <canvas id="ribbon" aria-hidden="true"></canvas>
@@ -132,15 +137,20 @@
  <dialog id="case1" aria-labelledby="caseTitle1"><div class="inner">
   <form method="dialog"><button aria-label="Close" class="circle" autofocus><svg class="icon x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
   <h3 id="caseTitle1">FPGA digital music workstation</h3>
-  <div class="detail"><img src="workstation.png" alt="HDMI simulation showing two piano voices, the mixed waveform and a keyboard" loading="lazy"></div><div class="meta">Oct – Dec 2026 · SystemVerilog · Vivado · Spartan-7</div><p>My teammate and I turned a USB keyboard into a playable instrument. Our FPGA synthesizes piano, plucked guitar, drums, and a sawtooth synth, while an HDMI display shows the notes and live waveform.</p><p>I built the piano, guitar, and percussion engines in SystemVerilog. All ten simulation tests passed, and after pipelining the audio path I met the 100 MHz target with 1.936 ns of timing margin.</p><a href="https://github.com/krishenmathur1000/FPGA-Music-Workstation" class="button black" target="_blank" rel="noopener">View on GitHub</a>
+  <div class="detail"><img src="workstation.png" alt="HDMI simulation showing two piano voices, the mixed waveform and a keyboard" loading="lazy"></div><div class="meta">Oct – Dec 2026 · SystemVerilog · Vivado · Spartan-7</div><p>My teammate and I turned a USB keyboard into a playable instrument. Our FPGA synthesizes piano, plucked guitar, drums, and a sawtooth synth, while an HDMI display shows the notes and live waveform.</p><p>I built the piano, guitar, and percussion engines in SystemVerilog. All ten simulation tests passed, and after pipelining the audio path I met the 100 MHz target with 1.936 ns of timing margin.</p><a href="fpga-architecture.png" class="diagram" target="_blank" rel="noopener"><img src="fpga-architecture.png" alt="Workstation architecture showing keyboard input, MicroBlaze control, dual-voice synthesis and HDMI graphics" width="1536" height="1024" loading="lazy"><span>Open full architecture diagram</span></a>
+  <a href="https://github.com/krishenmathur1000/FPGA-Music-Workstation" class="button black" target="_blank" rel="noopener">View on GitHub</a>
  </div></dialog>
  </article>
  </div>
  <div class="catalog">
  
 <details>
- <summary><span>Project STEALTH</span><span class="meta">Wearable electronics</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
- <div class="details"><div class="meta">ESP32 · BLE · KiCad · Python</div><p>At I-MADE, I built a wearable that reads electrical activity in your muscles. It streams the signal to Python, where I classify three gestures in real time.</p><p>I designed a two-island flex PCB for the motion sensor, muscle sensor, and ESP32. We showed the system to over 300 people at Engineering Open House, where visitors could control a game by flexing their arms.</p><a href="https://github.com/krishenmathur1000/STEALTH---EMG-IMU" class="button black" target="_blank" rel="noopener">View on GitHub</a></div></details>
+ <summary id="stealth"><span>Project STEALTH · I-MADE</span><span class="meta">Wearable electronics</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
+ <div class="details wearable"><div class="meta">ESP32 · BLE · KiCad · Python</div><p>At I-MADE, I built a wearable that reads electrical activity in your muscles. It streams the signal to Python, where I classify three gestures in real time.</p><p>I designed a two-island flex PCB for the motion sensor, muscle sensor, and ESP32. We showed the system to over 300 people at Engineering Open House, where visitors could control a game by flexing their arms.</p><div class="pcb-images">
+   <a href="flex-pcb.png" target="_blank" rel="noopener"><img src="flex-pcb.png" alt="Two sections of the fabricated amber circuit board joined by a long flexible strip" width="532" height="723" loading="lazy"><span>Fabricated flex PCB</span></a>
+   <a href="flex-layout.png" target="_blank" rel="noopener"><img src="flex-layout.png" alt="KiCad routing between the sensor connector, ESP32 and test points" width="1532" height="581" loading="lazy"><span>KiCad layout</span></a>
+  </div>
+  <a href="https://github.com/krishenmathur1000/STEALTH---EMG-IMU" class="button black" target="_blank" rel="noopener">View on GitHub</a></div></details>
 <details>
  <summary><span>Motorcycle bench charger</span><span class="meta">Power electronics</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
  <div class="details"><div class="meta">EagleCAD · Battery management</div><p>I led the charger team for Ghost Electric Motorcycle at Illinois. We developed a benchtop DC charger for the bike’s battery pack, from the first circuit topology through a working prototype.</p><p>I worked on current limiting and protection logic so we could test the pack on the bench.</p></div></details>
@@ -165,10 +175,7 @@
 <section id="experience" class="wrap block">
  <h2>Experience<span>.</span></h2>
  <details><summary><span>Hero MotoCorp<small>Power Electronics Intern, Sourcing & Development</small></span><span class="meta">Jun – Jul 2026</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div class="details"><p>In Jaipur, I designed a 580 W power factor correction stage for an EV charger. It reached 94% efficiency in simulation. I also put together a bill of materials covering more than 120 parts and compared suppliers.</p></div></details>
-<details><summary><span>UIUC Technology Services<small>Team Lead, Student Technology Consultants</small></span><span class="meta">Apr 2026 – Present</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div class="details"><p>I train new consultants, take on escalated support tickets, and troubleshoot campus audiovisual systems.</p></div></details>
-<details><summary><span>I-MADE at Illinois<small>Project Engineer</small></span><span class="meta">Aug 2025 – Present</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div class="details"><p>I prototype wearable electronics, from the flex PCB to the live muscle-sensing demo we showed at Engineering Open House.</p></div></details>
-<details><summary><span>UIUC Technology Services<small>Student Technology Consultant</small></span><span class="meta">Mar 2025 – Apr 2026</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div class="details"><p>I helped students and staff troubleshoot campus hardware and software before moving into the team lead role.</p></div></details>
-<details><summary><span>Ghost Electric Motorcycle<small>Charger Team Lead</small></span><span class="meta">Jan 2025 – Mar 2026</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div class="details"><p>I led the student team that took a battery charger from circuit design to a bench-tested prototype for our electric motorcycle.</p></div></details>
+<details><summary><span>UIUC Technology Services<small>Student Technology Consultant &amp; Team Lead</small></span><span class="meta">Mar 2025 – Oct 2026</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div class="details"><p>I started out helping students and staff troubleshoot hardware and software. In April 2026, I became a team lead, trained new consultants, handled escalated tickets, and kept classroom AV systems running.</p></div></details>
 </section>
 <section id="about" class="wrap block">
  <div class="portrait"><img src="krishen.jpg" alt="Krishen Mathur by the Brooklyn Bridge at night" loading="lazy"></div>
@@ -188,6 +195,7 @@
  <div class="end"><a class="logo" aria-label="Krishen Mathur home" href="#home"><svg class="icon mark" viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15v6m6-12v18m6-24v30m6-21v12m6-18v24m6-18v12m6-9v6" stroke-width="3.9"/></svg>KM</a><a href="https://www.linkedin.com/in/krishen-mathur-8362a6241/" class="" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/krishenmathur1000" class="" target="_blank" rel="noopener">GitHub</a><a href="resume.pdf" class="" target="_blank" rel="noopener">Résumé</a><a href="#home">Back to top</a></div>
  </div>
 </footer>
+<button class="button black stop-music" hidden><svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>Pause music</button>
 <canvas id="trail" aria-hidden="true"></canvas>
 </body>
 </html>
