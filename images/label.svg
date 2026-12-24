@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+ <defs>
+   <path id="topArc" d="M 17,100 A 83,83 0 1,1 183,100"/>
+   <path id="bottomArc" d="M 11,100 A 89,89 0 0,0 189,100"/>
+   <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".71" numOctaves="3" stitchTiles="stitch"/></filter>
+ </defs>
+ <circle cx="100" cy="100" r="99" fill="#ff571f"/>
+ <circle cx="100" cy="100" r="95" fill="none" stroke="#251a13" stroke-width=".8"/>
+ <circle cx="100" cy="100" r="76" fill="none" stroke="#251a13" stroke-width=".65"/>
+ <g font-family="Arial,sans-serif" font-weight="700" fill="#1b1612" text-anchor="middle">
+   <text font-size="10.6" letter-spacing="2.4"><textPath href="#topArc" startOffset="50%">KRISHEN MATHUR</textPath></text>
+   <text font-size="9" letter-spacing="2.1"><textPath href="#bottomArc" startOffset="50%">ELECTRICAL ENGINEERING</textPath></text>
+   <text x="48" y="103" font-size="9">SIDE A</text><text x="151" y="103" font-size="9">33 ⅓</text>
+   <text x="100" y="70" font-size="42" font-weight="1000" letter-spacing="-4" transform="translate(-2,0)">KM</text>
+   <circle cx="15" cy="100" r="2.3"/><circle cx="185" cy="100" r="2.3"/>
+ </g>
+ <g stroke="#1c1714" stroke-width="2.6" stroke-linecap="round">
+ <path d="M56 136v2"/><path d="M60 134v6"/><path d="M64 132.5v9"/><path d="M68 134.5v5"/><path d="M72 131.5v11"/><path d="M76 127.5v19"/><path d="M80 132.5v9"/><path d="M84 135v4"/><path d="M88 133v8"/><path d="M92 130v14"/><path d="M96 124.5v25"/><path d="M100 121v32"/><path d="M104 126.5v21"/><path d="M108 131v12"/><path d="M112 135v4"/><path d="M116 131.5v11"/><path d="M120 129v16"/><path d="M124 132.5v9"/><path d="M128 134v6"/><path d="M132 135v4"/><path d="M136 133v8"/><path d="M140 135.5v3"/><path d="M144 136v2"/>
+ </g>
+ <circle cx="100" cy="100" r="98" filter="url(#paper)" opacity=".23" style="mix-blend-mode:multiply"/>
+ <circle cx="100" cy="100" r="17" fill="none" stroke="#762702" stroke-opacity=".43"/>
+ <circle cx="100" cy="100" r="16" fill="none" stroke="#ff925c"/>
+</svg>

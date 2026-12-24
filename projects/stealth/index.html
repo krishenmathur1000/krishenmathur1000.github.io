@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7f2">
+<title>Project STEALTH | Krishen Mathur</title>
+<meta name="description" content="I designed a two-island flex PCB in KiCad and used an ESP32 to stream muscle signals for real-time gesture recognition at I-MADE.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://krishenmathur1000.github.io/projects/stealth/">
+<meta property="og:site_name" content="Krishen Mathur">
+<meta property="og:title" content="Project STEALTH | Krishen Mathur">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://krishenmathur1000.github.io/projects/stealth/">
+<meta property="og:description" content="I designed a two-island flex PCB in KiCad and used an ESP32 to stream muscle signals for real-time gesture recognition at I-MADE.">
+<meta property="og:image" content="https://krishenmathur1000.github.io/images/stealth.jpg">
+<meta property="og:image:alt" content="Project STEALTH | Krishen Mathur">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Project STEALTH | Krishen Mathur">
+<meta name="twitter:description" content="I designed a two-island flex PCB in KiCad and used an ESP32 to stream muscle signals for real-time gesture recognition at I-MADE.">
+<meta name="twitter:image" content="https://krishenmathur1000.github.io/images/stealth.jpg">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css?v=3">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Project STEALTH", "url": "https://krishenmathur1000.github.io/projects/stealth/", "description": "I designed a two-island flex PCB in KiCad and used an ESP32 to stream muscle signals for real-time gesture recognition at I-MADE.", "image": "https://krishenmathur1000.github.io/images/stealth.jpg", "author": {"@type": "Person", "name": "Krishen Mathur", "url": "https://krishenmathur1000.github.io/"}}</script>
+<script src="/deck.js?v=3" defer></script>
+</head>
+<body>
+<a class="skip" href="#project">Skip to project</a>
+<header class="wrap">
+ <a class="logo" aria-label="KM – Krishen Mathur home" href="/#home"><svg class="icon mark" viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15v6m6-12v18m6-24v30m6-21v12m6-18v24m6-18v12m6-9v6" stroke-width="3.9"/></svg>KM</a>
+ <nav id="links" aria-label="Main"><a href="/#projects">Projects</a><a href="/#experience">Experience</a><a href="/#about">About</a></nav>
+ <a class="button black contact" href="/#contact"><svg class="icon mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Get in touch</a>
+ <button id="hamburger" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="icon x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+</header>
+<main class="standalone wrap" id="project">
+ <a class="textlink" href="/#projects">All projects</a>
+ <article class="inner">
+  <h1>Project STEALTH</h1>
+  <p class="outcome">Custom fabricated two‑island flex PCB · KiCad layout</p>
+  <div class="meta">I-MADE · KiCad · ESP32 · Bluetooth LE · Python</div>
+  <p>At I-MADE, I built a wearable that turns a muscle flex into a game control. An ESP32 streams muscle signals from a MyoWare sensor over Bluetooth. My Python code filters the signal and recognizes three gestures in real time.</p>
+  <p>I laid out a custom two-island flex PCB in KiCad for the ESP32, the muscle sensor, and a motion sensor. The narrow section between the two islands carries the signals while the board bends.</p>
+  <p>We showed the system to more than 300 people at Engineering Open House. Visitors played by flexing their arms.</p>
+  <div class="pcb-images">
+   <a href="/flex-pcb.png" target="_blank" rel="noopener"><img src="/images/stealth.webp" alt="Two sections of the fabricated amber circuit board joined by a long flexible strip" width="532" height="723" loading="lazy"><span>Fabricated flex PCB</span></a>
+   <a href="/flex-layout.png" target="_blank" rel="noopener"><img src="/flex-layout.png" alt="KiCad routing between the sensor connector, ESP32 and test points" width="1532" height="581" loading="lazy"><span>KiCad layout</span></a>
+  </div>
+  <a href="https://github.com/krishenmathur1000/STEALTH---EMG-IMU" class="button black" target="_blank" rel="noopener">View on GitHub</a>
+ <button type="button" class="button outline copy" data-url="/projects/stealth/">Copy link</button><span role="status" class="feedback"></span>
+ </article>
+</main>
+<canvas id="trail" aria-hidden="true"></canvas>
+</body>
+</html>

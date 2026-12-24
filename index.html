@@ -4,22 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f7f2">
-<title>Krishen Mathur — Electrical Engineering</title>
-<meta name="description" content="Hardware projects by Krishen Mathur, an electrical engineering student at UIUC building analog audio gear, FPGA instruments, and power electronics.">
-<meta property="og:title" content="Krishen Mathur — Electrical Engineering">
-<meta property="og:description" content="From a two-channel DJ mixer to a four-instrument FPGA workstation. Explore my projects and experience.">
-<meta property="og:image" content="https://krishenmathur1000.github.io/krishen.jpg">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=2">
-<script src="deck.js?v=2" defer></script>
+<title>Krishen Mathur | Electrical Engineering at UIUC</title>
+<meta name="description" content="UIUC electrical engineering student seeking Summer 2027 internships and Fall 2027 co-ops in hardware, semiconductors, power electronics and hardware validation.">
+<link rel="canonical" href="https://krishenmathur1000.github.io/">
+<meta name="author" content="Krishen Mathur">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Krishen Mathur">
+<meta property="og:title" content="Krishen Mathur | Electrical Engineering at UIUC">
+<meta property="og:description" content="A DJ mixer, a two-voice FPGA workstation and a wearable flex PCB. I’m looking for a Summer 2027 internship or Fall 2027 co-op.">
+<meta property="og:url" content="https://krishenmathur1000.github.io/">
+<meta property="og:image" content="https://krishenmathur1000.github.io/images/portfolio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Krishen Mathur, electrical engineering at UIUC, with an orange and black turntable">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Krishen Mathur | Electrical Engineering at UIUC">
+<meta name="twitter:description" content="Audio hardware, digital design and wearable electronics. Open to Summer 2027 internships and Fall 2027 co-ops.">
+<meta name="twitter:image" content="https://krishenmathur1000.github.io/images/portfolio.jpg">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="/fonts/dm-sans.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=3">
+<script src="/deck.js?v=3" defer></script>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"ProfilePage",
+ "url":"https://krishenmathur1000.github.io/",
+ "mainEntity":{
+  "@type":"Person","name":"Krishen Mathur","url":"https://krishenmathur1000.github.io/",
+  "image":"https://krishenmathur1000.github.io/krishen.jpg",
+  "affiliation":{"@type":"CollegeOrUniversity","name":"University of Illinois Urbana-Champaign"},
+  "sameAs":["https://github.com/krishenmathur1000","https://www.linkedin.com/in/krishen-mathur-8362a6241/"],
+  "knowsAbout":["Electrical engineering","Analog circuits","FPGA design","Semiconductor characterization","Power electronics","Hardware validation"]
+ }
+}
+</script>
 </head>
 <body id="home">
 <a href="#projects" class="skip">Skip to projects</a>
 <header class="wrap">
- <a class="logo" aria-label="Krishen Mathur home" href="#home"><svg class="icon mark" viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15v6m6-12v18m6-24v30m6-21v12m6-18v24m6-18v12m6-9v6" stroke-width="3.9"/></svg>KM</a>
+ <a class="logo" aria-label="KM – Krishen Mathur home" href="#home"><svg class="icon mark" viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15v6m6-12v18m6-24v30m6-21v12m6-18v24m6-18v12m6-9v6" stroke-width="3.9"/></svg>KM</a>
  <nav id="links" aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
  <a class="button black contact" href="#contact"><svg class="icon mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Get in touch</a>
  <button id="hamburger" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="icon x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
@@ -29,35 +54,13 @@
  <div class="intro">
   <div class="eyebrow">Electrical Engineering <b>/</b> UIUC ’27</div>
   <h1 id="name">Krishen<br>Mathur<span>.</span></h1>
-  <p>I build analog mixers, FPGA synths, and power electronics. I love the moment a circuit goes from a line on a scope to sound in a speaker.</p>
-  <div class="actions"><a class="button orange" href="#projects"><svg class="icon grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/><rect x="3" y="13" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/><rect x="13" y="3" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/><rect x="13" y="13" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/></svg>View projects</a><a href="resume.pdf" class="button outline" target="_blank" rel="noopener"><svg class="icon doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5M9 12h6M9 16h6"/></svg>Résumé</a></div>
+  <p>I’m looking for a <strong>Summer 2027 internship</strong> or <strong>Fall 2027 co-op</strong> in hardware engineering, semiconductor engineering, power electronics, or hardware validation.</p>
+  <div class="actions"><a class="button orange" href="#projects"><svg class="icon grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/><rect x="3" y="13" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/><rect x="13" y="3" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/><rect x="13" y="13" width="7.7" height="7.7" rx="1.7" fill="currentColor" stroke="none"/></svg>View projects</a><a href="/resume.pdf" class="button outline" aria-label="View résumé (PDF)" target="_blank" rel="noopener"><svg class="icon doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5M9 12h6M9 16h6"/></svg>Résumé</a></div>
  </div>
  <div class="deck">
   <button id="record" aria-label="Play or pause Side A. Drag or use the left and right keys to seek." aria-pressed="false" aria-describedby="spinText">
-   <canvas id="grooves" aria-hidden="true"></canvas>
-   <svg class="label" viewBox="0 0 200 200" aria-hidden="true">
- <defs>
-   <path id="topArc" d="M 17,100 A 83,83 0 1,1 183,100"/>
-   <path id="bottomArc" d="M 11,100 A 89,89 0 0,0 189,100"/>
-   <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".71" numOctaves="3" stitchTiles="stitch"/></filter>
- </defs>
- <circle cx="100" cy="100" r="99" fill="#ff571f"/>
- <circle cx="100" cy="100" r="95" fill="none" stroke="#251a13" stroke-width=".8"/>
- <circle cx="100" cy="100" r="76" fill="none" stroke="#251a13" stroke-width=".65"/>
- <g font-family="Arial,sans-serif" font-weight="700" fill="#1b1612" text-anchor="middle">
-   <text font-size="10.6" letter-spacing="2.4"><textPath href="#topArc" startOffset="50%">KRISHEN MATHUR</textPath></text>
-   <text font-size="9" letter-spacing="2.1"><textPath href="#bottomArc" startOffset="50%">ELECTRICAL ENGINEERING</textPath></text>
-   <text x="48" y="103" font-size="9">SIDE A</text><text x="151" y="103" font-size="9">33 ⅓</text>
-   <text x="100" y="70" font-size="42" font-weight="1000" letter-spacing="-4" transform="translate(-2,0)">KM</text>
-   <circle cx="15" cy="100" r="2.3"/><circle cx="185" cy="100" r="2.3"/>
- </g>
- <g stroke="#1c1714" stroke-width="2.6" stroke-linecap="round">
- <path d="M56 136v2"/><path d="M60 134v6"/><path d="M64 132.5v9"/><path d="M68 134.5v5"/><path d="M72 131.5v11"/><path d="M76 127.5v19"/><path d="M80 132.5v9"/><path d="M84 135v4"/><path d="M88 133v8"/><path d="M92 130v14"/><path d="M96 124.5v25"/><path d="M100 121v32"/><path d="M104 126.5v21"/><path d="M108 131v12"/><path d="M112 135v4"/><path d="M116 131.5v11"/><path d="M120 129v16"/><path d="M124 132.5v9"/><path d="M128 134v6"/><path d="M132 135v4"/><path d="M136 133v8"/><path d="M140 135.5v3"/><path d="M144 136v2"/>
- </g>
- <circle cx="100" cy="100" r="98" filter="url(#paper)" opacity=".23" style="mix-blend-mode:multiply"/>
- <circle cx="100" cy="100" r="17" fill="none" stroke="#762702" stroke-opacity=".43"/>
- <circle cx="100" cy="100" r="16" fill="none" stroke="#ff925c"/>
-</svg><span class="pin"></span>
+   <img id="grooves" src="/images/grooves.webp" alt="" width="1080" height="1080" fetchpriority="high">
+   <img class="label" alt="" src="/images/label.svg"><span class="pin"></span>
   </button>
   <svg class="arm" viewBox="0 0 610 540" aria-hidden="true">
 <defs>
@@ -104,7 +107,7 @@
  <path d="M-9 55h18v10l-3 3H-7l-2 -3Z" fill="#ff5924"/><path d="M-8 65h16" stroke="#a62500" stroke-width="2"/>
  </g></g>
 </g></svg>
-  <audio id="track" preload="metadata" loop src="side-a.mp3"></audio>
+  <audio id="track" preload="none" loop src="side-a.mp3"></audio>
   <button class="hint" id="spin">
    <svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path id="playIcon" d="M5 2l13 8-13 8z"/><path id="pauseIcon" d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>
    <span id="spinText">Play Side A</span>
@@ -115,74 +118,92 @@
 <canvas id="ribbon" aria-hidden="true"></canvas>
 <section id="projects" class="wrap block">
  <div class="heading"><h2>Projects<span>.</span></h2><a href="https://github.com/krishenmathur1000" class="textlink" target="_blank" rel="noopener">GitHub</a></div>
- <div class="pair">
- <article>
- <button class="feature" aria-haspopup="dialog" data-target="case0">
-  <span class="cover"><img src="mixer.jpg" alt="Wired breadboard prototype of the two-channel mixer" loading="lazy"></span>
+ <div class="featured">
+<article id="analog-dj-mixer">
+ <a class="feature" href="/projects/analog-dj-mixer/" aria-haspopup="dialog" data-target="case0">
+  <span class="cover"><img src="/images/mixer.webp" width="980" height="1307" alt="Wired breadboard prototype of the two-channel mixer" loading="lazy"></span>
   <span class="titleline"><span class="title">Analog DJ mixer</span><span class="circle"><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></span></span>
+  <span class="outcome">Under 1% THD · 2.16 mV RMS noise</span>
   <span class="caption">Two decks, one crossfader, and a breadboard full of op-amps.</span>
- </button>
+ </a>
  <dialog id="case0" aria-labelledby="caseTitle0"><div class="inner">
-  <form method="dialog"><button aria-label="Close" class="circle" autofocus><svg class="icon x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
+  <form method="dialog"><button aria-label="Close project" class="circle" autofocus><svg class="icon x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
   <h3 id="caseTitle0">Analog DJ mixer</h3>
-  <div class="detail"><img src="mixer.jpg" alt="Wired breadboard prototype of the two-channel mixer" loading="lazy"></div><div class="meta">May – Oct 2026 · Altium · LTspice · Python</div><p>I built a two-channel mixer with adjustable filters and a constant-power crossfader. Getting the controls to play nicely together meant adding a buffer between each volume pot and its filter.</p><p>On the bench I measured less than 1% total harmonic distortion and 2.16 mV RMS noise. Then came the fun test. I plugged in a speaker and mixed both tracks. I’ve since routed the signal chain on a multilayer PCB.</p><a href="https://github.com/krishenmathur1000/Analog-DJ-Board" class="button black" target="_blank" rel="noopener">View on GitHub</a>
+  <div class="detail"><img src="/images/mixer.webp" width="980" height="1307" alt="Wired breadboard prototype of the two-channel mixer" loading="lazy"></div><div class="meta">May – Oct 2026 · Altium · LTspice · Python</div><p>I built a two-channel mixer with adjustable filters and a constant-power crossfader. Getting the controls to play nicely together meant adding a buffer between each volume pot and its filter.</p><p>On the bench I measured less than 1% total harmonic distortion and 2.16 mV RMS noise. Then came the fun test. I plugged in a speaker and mixed both tracks. I’ve since routed the signal chain on a multilayer PCB.</p><a href="https://github.com/krishenmathur1000/Analog-DJ-Board" class="button black" target="_blank" rel="noopener">View on GitHub</a>
+ <button type="button" class="button outline copy" data-url="/projects/analog-dj-mixer/">Copy link</button><span role="status" class="feedback"></span>
  </div></dialog>
  </article>
-<article>
- <button class="feature" aria-haspopup="dialog" data-target="case1">
-  <span class="cover"><img src="workstation.png" alt="HDMI simulation showing two piano voices, the mixed waveform and a keyboard" loading="lazy"></span>
-  <span class="titleline"><span class="title">FPGA digital music workstation</span><span class="circle"><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></span></span>
-  <span class="caption">A keyboard, four instruments, and two voices running in hardware.</span>
- </button>
+<article id="fpga-music-workstation">
+ <a class="feature" href="/projects/fpga-music-workstation/" aria-haspopup="dialog" data-target="case1">
+  <span class="cover"><img src="/workstation.png" width="1280" height="960" alt="HDMI simulation showing two piano voices, the mixed waveform and a keyboard" loading="lazy"></span>
+  <span class="titleline"><span class="title">FPGA music workstation</span><span class="circle"><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></span></span>
+  <span class="outcome">100 MHz clock · 50 kHz audio synthesis · 10 simulation tests passed</span>
+  <span class="caption">A USB keyboard plays four instruments through two voices on a Spartan-7.</span>
+ </a>
  <dialog id="case1" aria-labelledby="caseTitle1"><div class="inner">
-  <form method="dialog"><button aria-label="Close" class="circle" autofocus><svg class="icon x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
-  <h3 id="caseTitle1">FPGA digital music workstation</h3>
-  <div class="detail"><img src="workstation.png" alt="HDMI simulation showing two piano voices, the mixed waveform and a keyboard" loading="lazy"></div><div class="meta">Oct – Dec 2026 · SystemVerilog · Vivado · Spartan-7</div><p>My teammate and I turned a USB keyboard into a playable instrument. Our FPGA synthesizes piano, plucked guitar, drums, and a sawtooth synth, while an HDMI display shows the notes and live waveform.</p><p>I built the piano, guitar, and percussion engines in SystemVerilog. All ten simulation tests passed, and after pipelining the audio path I met the 100 MHz target with 1.936 ns of timing margin.</p><a href="fpga-architecture.png" class="diagram" target="_blank" rel="noopener"><img src="fpga-architecture.png" alt="Workstation architecture showing keyboard input, MicroBlaze control, dual-voice synthesis and HDMI graphics" width="1536" height="1024" loading="lazy"><span>Open full architecture diagram</span></a>
+  <form method="dialog"><button aria-label="Close project" class="circle" autofocus><svg class="icon x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
+  <h3 id="caseTitle1">FPGA music workstation</h3>
+  <div class="detail"><img src="/workstation.png" width="1280" height="960" alt="HDMI simulation showing two piano voices, the mixed waveform and a keyboard" loading="lazy"></div><div class="meta">Oct – Dec 2026 · SystemVerilog · Vivado · Spartan-7</div><p>My teammate and I turned a USB keyboard into a playable instrument. Our FPGA generates 50,000 audio samples per second for piano, plucked guitar, drums, and a sawtooth synth, while an HDMI display shows the notes and live waveform.</p><p>I built the piano, guitar, and percussion engines in SystemVerilog. All ten simulation tests passed, and after pipelining the audio path I met the 100 MHz target with 1.936 ns of timing margin.</p><a href="/fpga-architecture.png" class="diagram" target="_blank" rel="noopener"><img src="/images/diagram.webp" alt="Workstation architecture showing keyboard input, MicroBlaze control, dual-voice synthesis and HDMI graphics" width="1536" height="1024" loading="lazy"><span>Open full architecture diagram</span></a>
   <a href="https://github.com/krishenmathur1000/FPGA-Music-Workstation" class="button black" target="_blank" rel="noopener">View on GitHub</a>
+ <button type="button" class="button outline copy" data-url="/projects/fpga-music-workstation/">Copy link</button><span role="status" class="feedback"></span>
+ </div></dialog>
+ </article>
+<article id="stealth">
+ <a class="feature" href="/projects/stealth/" aria-haspopup="dialog" data-target="case2">
+  <span class="cover"><img src="/flex-layout.png" width="1532" height="581" alt="KiCad layout of the two-island flex PCB" loading="lazy"></span>
+  <span class="titleline"><span class="title">Project STEALTH</span><span class="circle"><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></span></span>
+  <span class="outcome">Custom fabricated two‑island flex PCB · KiCad layout</span>
+  <span class="caption">An ESP32 streams muscle signals for real-time gesture recognition at I-MADE.</span>
+ </a>
+ <dialog id="case2" aria-labelledby="caseTitle2"><div class="inner">
+  <form method="dialog"><button aria-label="Close project" class="circle" autofocus><svg class="icon x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
+  <h3 id="caseTitle2">Project STEALTH</h3>
+  <div class="meta">I-MADE · KiCad · ESP32 · Bluetooth LE · Python</div>
+  <p>At I-MADE, I built a wearable that turns a muscle flex into a game control. An ESP32 streams muscle signals from a MyoWare sensor over Bluetooth. My Python code filters the signal and recognizes three gestures in real time.</p>
+  <p>I laid out a custom two-island flex PCB in KiCad for the ESP32, the muscle sensor, and a motion sensor. The narrow section between the two islands carries the signals while the board bends.</p>
+  <p>We showed the system to more than 300 people at Engineering Open House. Visitors played by flexing their arms.</p>
+  <div class="pcb-images">
+   <a href="/flex-pcb.png" target="_blank" rel="noopener"><img src="/images/stealth.webp" alt="Two sections of the fabricated amber circuit board joined by a long flexible strip" width="532" height="723" loading="lazy"><span>Fabricated flex PCB</span></a>
+   <a href="/flex-layout.png" target="_blank" rel="noopener"><img src="/flex-layout.png" alt="KiCad routing between the sensor connector, ESP32 and test points" width="1532" height="581" loading="lazy"><span>KiCad layout</span></a>
+  </div>
+  <a href="https://github.com/krishenmathur1000/STEALTH---EMG-IMU" class="button black" target="_blank" rel="noopener">View on GitHub</a>
+ <button type="button" class="button outline copy" data-url="/projects/stealth/">Copy link</button><span role="status" class="feedback"></span>
  </div></dialog>
  </article>
  </div>
  <div class="catalog">
- 
-<details>
- <summary id="stealth"><span>Project STEALTH · I-MADE</span><span class="meta">Wearable electronics</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
- <div class="details wearable"><div class="meta">ESP32 · BLE · KiCad · Python</div><p>At I-MADE, I built a wearable that reads electrical activity in your muscles. It streams the signal to Python, where I classify three gestures in real time.</p><p>I designed a two-island flex PCB for the motion sensor, muscle sensor, and ESP32. We showed the system to over 300 people at Engineering Open House, where visitors could control a game by flexing their arms.</p><div class="pcb-images">
-   <a href="flex-pcb.png" target="_blank" rel="noopener"><img src="flex-pcb.png" alt="Two sections of the fabricated amber circuit board joined by a long flexible strip" width="532" height="723" loading="lazy"><span>Fabricated flex PCB</span></a>
-   <a href="flex-layout.png" target="_blank" rel="noopener"><img src="flex-layout.png" alt="KiCad routing between the sensor connector, ESP32 and test points" width="1532" height="581" loading="lazy"><span>KiCad layout</span></a>
-  </div>
-  <a href="https://github.com/krishenmathur1000/STEALTH---EMG-IMU" class="button black" target="_blank" rel="noopener">View on GitHub</a></div></details>
-<details>
+<details id="motorcycle-charger">
  <summary><span>Motorcycle bench charger</span><span class="meta">Power electronics</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
- <div class="details"><div class="meta">EagleCAD · Battery management</div><p>I led the charger team for Ghost Electric Motorcycle at Illinois. We developed a benchtop DC charger for the bike’s battery pack, from the first circuit topology through a working prototype.</p><p>I worked on current limiting and protection logic so we could test the pack on the bench.</p></div></details>
-<details>
+ <div class="details"><div class="meta">EagleCAD · Battery management</div><p>I led the charger team for Ghost Electric Motorcycle at Illinois. We developed a benchtop DC charger for the bike’s battery pack, from the first circuit topology through a working prototype.</p><p>I worked on current limiting and protection logic so we could test the pack on the bench.</p><a class="permalink" href="#motorcycle-charger">Direct link</a></div></details>
+<details id="mosfet-characterization">
  <summary><span>MOSFET characterization</span><span class="meta">Semiconductors</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
- <div class="details"><img src="threshold.png" alt="Measured drain current and linear fit for threshold voltage extraction" loading="lazy"><div class="meta">Device physics · Data analysis</div><p>How much does the method change a threshold voltage measurement? I ran two extractions on the same transistor data.</p><p>The constant-current method gave 2.056 V. Extrapolating the square root of drain current gave 2.102 V, a difference of 46 mV.</p><a href="https://github.com/krishenmathur1000/Semiconductor-characterization" class="button black" target="_blank" rel="noopener">View on GitHub</a></div></details>
-<details>
+ <div class="details"><img src="/threshold.png" width="640" height="480" alt="Measured drain current and linear fit for threshold voltage extraction" loading="lazy"><div class="meta">Device physics · Data analysis</div><p>How much does the method change a threshold voltage measurement? I ran two extractions on the same transistor data.</p><p>The constant-current method gave 2.056 V. Extrapolating the square root of drain current gave 2.102 V, a difference of 46 mV.</p><a href="https://github.com/krishenmathur1000/Semiconductor-characterization" class="button black" target="_blank" rel="noopener">View on GitHub</a><a class="permalink" href="#mosfet-characterization">Direct link</a></div></details>
+<details id="camera-tracking">
  <summary><span>Camera tracking platform</span><span class="meta">Embedded vision</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
- <div class="details"><div class="meta">Raspberry Pi · Python · OpenCV</div><p>I built a motorized pan-and-tilt camera on a Raspberry Pi 4. It uses YuNet to find faces and SFace to distinguish known and unknown people.</p><p>I translated the distance from the center of the frame into motor commands. Requiring a consistent match across several frames helped keep the camera from reacting to a single bad detection.</p><a href="https://github.com/krishenmathur1000/Turret" class="button black" target="_blank" rel="noopener">View on GitHub</a></div></details>
-<details>
+ <div class="details"><div class="meta">Raspberry Pi · Python · OpenCV</div><p>I built a motorized pan-and-tilt camera on a Raspberry Pi 4. It uses YuNet to find faces and SFace to distinguish known and unknown people.</p><p>I translated the distance from the center of the frame into motor commands. Requiring a consistent match across several frames helped keep the camera from reacting to a single bad detection.</p><a href="https://github.com/krishenmathur1000/Turret" class="button black" target="_blank" rel="noopener">View on GitHub</a><a class="permalink" href="#camera-tracking">Direct link</a></div></details>
+<details id="mattress-topper">
  <summary><span>Sleep-sensing mattress topper</span><span class="meta">Sensor arrays</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
- <div class="details"><div class="meta">Analog multiplexers · Embedded systems</div><p>I helped prototype a mattress topper that maps pressure for sleep tracking.</p><p>With more than 100 sensor channels, routing was half the problem. We used analog multiplexers to read the array through a smaller set of inputs.</p></div></details>
+ <div class="details"><div class="meta">Analog multiplexers · Embedded systems</div><p>I helped prototype a mattress topper that maps pressure for sleep tracking.</p><p>With more than 100 sensor channels, routing was half the problem. We used analog multiplexers to read the array through a smaller set of inputs.</p><a class="permalink" href="#mattress-topper">Direct link</a></div></details>
 <h3 class="early">High school projects</h3>
- <details>
+ <details id="f1-in-schools">
  <summary><span>F1 in Schools</span><span class="meta">Mechanical design</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
- <div class="details"><div class="meta">CAD · CFD · Manufacturing</div><p>As team principal and aerodynamics lead, I had two months with my team to design, simulate, and manufacture a 1:20 scale CO₂-powered car.</p><p>We iterated on the body in CFD and raced at the UAE national finals on the Yas Marina circuit in Abu Dhabi.</p></div></details>
-<details>
+ <div class="details"><div class="meta">CAD · CFD · Manufacturing</div><p>As team principal and aerodynamics lead, I had two months with my team to design, simulate, and manufacture a 1:20 scale CO₂-powered car.</p><p>We iterated on the body in CFD and raced at the UAE national finals on the Yas Marina circuit in Abu Dhabi.</p><a class="permalink" href="#f1-in-schools">Direct link</a></div></details>
+<details id="project-rust">
  <summary><span>Project Rust</span><span class="meta">Materials recovery</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
- <div class="details"><div class="meta">Prototyping · Team leadership</div><p>I led a high school capstone team building a small-scale recycling line for rusty scrap.</p><p>We tested a process for separating and sifting iron oxide, exploring whether the recovered material could be used as a raw ingredient for cosmetic pigments.</p></div></details>
+ <div class="details"><div class="meta">Prototyping · Team leadership</div><p>I led a high school capstone team building a small-scale recycling line for rusty scrap.</p><p>We tested a process for separating and sifting iron oxide, exploring whether the recovered material could be used as a raw ingredient for cosmetic pigments.</p><a class="permalink" href="#project-rust">Direct link</a></div></details>
  </div>
 </section>
 <section id="experience" class="wrap block">
  <h2>Experience<span>.</span></h2>
- <details><summary><span>Hero MotoCorp<small>Power Electronics Intern, Sourcing & Development</small></span><span class="meta">Jun – Jul 2026</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div class="details"><p>In Jaipur, I designed a 580 W power factor correction stage for an EV charger. It reached 94% efficiency in simulation. I also put together a bill of materials covering more than 120 parts and compared suppliers.</p></div></details>
-<details><summary><span>UIUC Technology Services<small>Student Technology Consultant &amp; Team Lead</small></span><span class="meta">Mar 2025 – Oct 2026</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div class="details"><p>I started out helping students and staff troubleshoot hardware and software. In April 2026, I became a team lead, trained new consultants, handled escalated tickets, and kept classroom AV systems running.</p></div></details>
+ <details id="hero-motocorp"><summary><span>Hero MotoCorp · CITL<small>Power Electronics Intern, Sourcing &amp; Development</small><span class="outcome">580 W PFC converter · ~94% simulated efficiency</span></span><span class="meta">Jun – Jul 2026</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div class="details"><p>I interned through Hero MotoCorp’s Centre for Innovation, Technology and Learning (CITL) in Jaipur. I designed a boost converter for an EV charger’s power factor correction stage and checked startup, inrush current, and load changes in LTspice. I also put together a bill of materials covering more than 120 parts and compared suppliers.</p><a class="permalink" href="#hero-motocorp">Direct link</a></div></details>
+<details id="uiuc-technology-services"><summary><span>UIUC Technology Services<small>Student Technology Consultant &amp; Team Lead</small></span><span class="meta">Mar 2025 – Oct 2026</span><svg class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><div class="details"><p>I started out helping students and staff troubleshoot hardware and software. In April 2026, I became a team lead, trained new consultants, handled escalated tickets, and kept classroom AV systems running.</p><a class="permalink" href="#uiuc-technology-services">Direct link</a></div></details>
 </section>
 <section id="about" class="wrap block">
- <div class="portrait"><img src="krishen.jpg" alt="Krishen Mathur by the Brooklyn Bridge at night" loading="lazy"></div>
+ <div class="portrait"><img src="/images/portrait.webp" width="1000" height="1778" alt="Krishen Mathur by the Brooklyn Bridge at night" loading="lazy"></div>
  <div class="bio">
  <h2>About me<span>.</span></h2>
  <p>I’m Krishen, from Dubai and now in Champaign. I study electrical engineering at the University of Illinois Urbana-Champaign, with a minor in semiconductor engineering. I graduate in December 2027.</p>
- <p>Spotify’s on for about 98% of my day. Building a DJ mixer was my excuse to get a little closer to the other end of the cable.</p>
+ <p>Spotify’s on for about 98% of my day. Building a DJ mixer was my excuse to get a little closer to the other end of the cable. I love that first moment when a trace on the scope becomes sound in a speaker.</p>
  <p>For the other 2%, I’m probably playing football, watching Barça, or looking for a place worth writing about on my food blog.</p>
  </div>
 </section>
@@ -190,9 +211,9 @@
 <footer id="contact">
  <div class="wrap">
  <h2>Get in touch<span>.</span></h2>
- <p>I’m looking for hardware roles in analog design, FPGA development, and power electronics.</p>
+ <p>Hiring for Summer or Fall 2027? I’d love to hear what your team is building.</p>
  <a class="email" href="mailto:krishen2@illinois.edu"><svg class="icon mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>krishen2@illinois.edu</a>
- <div class="end"><a class="logo" aria-label="Krishen Mathur home" href="#home"><svg class="icon mark" viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15v6m6-12v18m6-24v30m6-21v12m6-18v24m6-18v12m6-9v6" stroke-width="3.9"/></svg>KM</a><a href="https://www.linkedin.com/in/krishen-mathur-8362a6241/" class="" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/krishenmathur1000" class="" target="_blank" rel="noopener">GitHub</a><a href="resume.pdf" class="" target="_blank" rel="noopener">Résumé</a><a href="#home">Back to top</a></div>
+ <div class="end"><a class="logo" aria-label="KM – Krishen Mathur home" href="#home"><svg class="icon mark" viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15v6m6-12v18m6-24v30m6-21v12m6-18v24m6-18v12m6-9v6" stroke-width="3.9"/></svg>KM</a><a href="https://www.linkedin.com/in/krishen-mathur-8362a6241/" class="" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/krishenmathur1000" class="" target="_blank" rel="noopener">GitHub</a><a href="/resume.pdf" download="Krishen-Mathur-Resume.pdf">Download résumé</a><a href="#home">Back to top</a></div>
  </div>
 </footer>
 <button class="button black stop-music" hidden><svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>Pause music</button>

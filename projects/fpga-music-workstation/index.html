@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7f2">
+<title>FPGA music workstation | Krishen Mathur</title>
+<meta name="description" content="A two-voice Spartan-7 workstation with a 100 MHz clock, 50 kHz audio synthesis and 10 passing simulation tests. See the design and HDMI simulation.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://krishenmathur1000.github.io/projects/fpga-music-workstation/">
+<meta property="og:site_name" content="Krishen Mathur">
+<meta property="og:title" content="FPGA music workstation | Krishen Mathur">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://krishenmathur1000.github.io/projects/fpga-music-workstation/">
+<meta property="og:description" content="A two-voice Spartan-7 workstation with a 100 MHz clock, 50 kHz audio synthesis and 10 passing simulation tests. See the design and HDMI simulation.">
+<meta property="og:image" content="https://krishenmathur1000.github.io/images/fpga-music-workstation.jpg">
+<meta property="og:image:alt" content="FPGA music workstation | Krishen Mathur">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FPGA music workstation | Krishen Mathur">
+<meta name="twitter:description" content="A two-voice Spartan-7 workstation with a 100 MHz clock, 50 kHz audio synthesis and 10 passing simulation tests. See the design and HDMI simulation.">
+<meta name="twitter:image" content="https://krishenmathur1000.github.io/images/fpga-music-workstation.jpg">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css?v=3">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "FPGA music workstation", "url": "https://krishenmathur1000.github.io/projects/fpga-music-workstation/", "description": "A two-voice Spartan-7 workstation with a 100 MHz clock, 50 kHz audio synthesis and 10 passing simulation tests. See the design and HDMI simulation.", "image": "https://krishenmathur1000.github.io/images/fpga-music-workstation.jpg", "author": {"@type": "Person", "name": "Krishen Mathur", "url": "https://krishenmathur1000.github.io/"}}</script>
+<script src="/deck.js?v=3" defer></script>
+</head>
+<body>
+<a class="skip" href="#project">Skip to project</a>
+<header class="wrap">
+ <a class="logo" aria-label="KM – Krishen Mathur home" href="/#home"><svg class="icon mark" viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15v6m6-12v18m6-24v30m6-21v12m6-18v24m6-18v12m6-9v6" stroke-width="3.9"/></svg>KM</a>
+ <nav id="links" aria-label="Main"><a href="/#projects">Projects</a><a href="/#experience">Experience</a><a href="/#about">About</a></nav>
+ <a class="button black contact" href="/#contact"><svg class="icon mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Get in touch</a>
+ <button id="hamburger" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="icon x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+</header>
+<main class="standalone wrap" id="project">
+ <a class="textlink" href="/#projects">All projects</a>
+ <article class="inner">
+  <h1>FPGA music workstation</h1>
+  <p class="outcome">100 MHz clock · 50 kHz audio synthesis · 10 simulation tests passed</p>
+  <div class="detail"><img src="/workstation.png" width="1280" height="960" alt="HDMI simulation showing two piano voices, the mixed waveform and a keyboard" loading="lazy"></div><div class="meta">Oct – Dec 2026 · SystemVerilog · Vivado · Spartan-7</div><p>My teammate and I turned a USB keyboard into a playable instrument. Our FPGA generates 50,000 audio samples per second for piano, plucked guitar, drums, and a sawtooth synth, while an HDMI display shows the notes and live waveform.</p><p>I built the piano, guitar, and percussion engines in SystemVerilog. All ten simulation tests passed, and after pipelining the audio path I met the 100 MHz target with 1.936 ns of timing margin.</p><a href="/fpga-architecture.png" class="diagram" target="_blank" rel="noopener"><img src="/images/diagram.webp" alt="Workstation architecture showing keyboard input, MicroBlaze control, dual-voice synthesis and HDMI graphics" width="1536" height="1024" loading="lazy"><span>Open full architecture diagram</span></a>
+  <a href="https://github.com/krishenmathur1000/FPGA-Music-Workstation" class="button black" target="_blank" rel="noopener">View on GitHub</a>
+ <button type="button" class="button outline copy" data-url="/projects/fpga-music-workstation/">Copy link</button><span role="status" class="feedback"></span>
+ </article>
+</main>
+<canvas id="trail" aria-hidden="true"></canvas>
+</body>
+</html>
